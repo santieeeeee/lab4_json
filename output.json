@@ -1,0 +1,34 @@
+[
+  {
+    "surname": "Иванов",
+    "name": "Иван",
+    "patronymic": "Иванович",
+    "course": 2,
+    "group": 101,
+    "average": 9.4
+  },
+  {
+    "surname": "Кузнецов",
+    "name": "Алексей",
+    "patronymic": "Михайлович",
+    "course": 2,
+    "group": 404,
+    "average": 9.33
+  },
+  {
+    "surname": "Смирнов",
+    "name": "Михаил",
+    "patronymic": "Дмитриевич",
+    "course": 3,
+    "group": 303,
+    "average": 9.33
+  },
+  {
+    "surname": "Орлов",
+    "name": "Сергей",
+    "patronymic": "Павлович",
+    "course": 4,
+    "group": 407,
+    "average": 9.67
+  }
+]
